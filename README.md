@@ -15,3 +15,5 @@ This tool allows users to perform basic file operations directly from the termin
 1. Display a file:
    ```bash
    node newfile.js cat <filename>
+
+   Any issues? Let me know: "mahnoorajmalm22@gmail.com"
